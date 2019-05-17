@@ -19,7 +19,7 @@ https://git-for-windows.github.io/
 ### 環境構築用ファイルの設置
 以下ファイルをダウンロードしてvagrantディレクトリに移動させる
 https://www.dropbox.com/s/6c754fnudwosigt/package.box?dl=0
-https://www.dropbox.com/s/bg8j8ctx7q8u3g6/Vagrantfile?dl=0
+https://www.dropbox.com/s/bg8j8ctx7q8u3g6/Vagrantfile?dl=0<br>
 エクスプローラーでvagrantディレクトリを開き、ダウンロードディレクトリから上記ファイルを移動させる
 
 `cd dev/vagrant`
