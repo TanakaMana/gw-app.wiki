@@ -57,3 +57,6 @@ vagrant sshした状態の/vagrantディレクトリで以下コマンドを実�
 `rails db:create`(DBを作る)<br>
 `rails db:migrate`(DB定義ファイルに沿ってテーブルを作成)<br>
 `rails s`(windowsの場合は「rails -b 0.0.0.0」)(サーバを起動)
+
+※Nodeのバージョンが古いエラーが起こる場合は以下記事を参考に解決
+https://blog.kobalab.net/entry/20170910/1505010764
