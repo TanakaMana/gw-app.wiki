@@ -44,14 +44,14 @@ vagrant sshした状態の/vagrantディレクトリで以下コマンドを実�
 `rbenv --version`でバージョン情報が返ってくることを確認
 
 ## 開発アプリケーションのダウンロード
-vagrant sshした状態の/vagrantディレクトリで以下コマンドを実行
+vagrant sshした状態の/vagrantディレクトリで以下コマンドを実行<br>
 `git clone https://github.com/TanakaMana/gw-app.git`
 `cd gw-app`
 
 ## 開発アプリケーションのセットアップ
 `rbenv install 2.5.3`<br>
 `rbenv rehash`<br>
-`ruby -v`で2.5.3になっていることを確認
+`ruby -v`で2.5.3になっていることを確認<br>
 `gem install bundler`<br>
 `bundle install`(Railsのライブラリ群をインストール)<br>
 `rails db:create`(DBを作る)<br>
