@@ -26,7 +26,7 @@ https://dashboard.heroku.com/account/billing
 
 ## Heroku Toolbeltをインストールする
 基本的にHerokuのコントロールはコマンドラインから行うのですが、Heroku Toolbeltをインストールする事によって、その為のHeroku専用コマンドが使えるようになります。
-こちらの作業はGitBush上で行ってください
+こちらの作業はGitBush上で行ってください<br>
 まずはHerokuでデプロイしたアプリケーションのディレクトリに移動します。
 
 `sudo yum install -y wget`<br>
