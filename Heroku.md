@@ -54,3 +54,6 @@ db情報に変更がある場合は
 
 エラーが起こっている時にログを見る<br>
 `heroku logs --tail`
+
+## heroku上のデータベースへの接続方法
+https://qiita.com/akiko-pusu/items/305e291465d6aac04bf3
