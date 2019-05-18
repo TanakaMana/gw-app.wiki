@@ -46,3 +46,6 @@ git branch
 `git pull origin master`
 
 `git push origin add-user-function`
+
+## 以降はこちらを見てね！
+https://ics.media/entry/14449/
