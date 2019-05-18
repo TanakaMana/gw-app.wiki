@@ -49,3 +49,6 @@ git branch
 
 ## 以降はこちらを見てね！
 https://ics.media/entry/14449/
+
+## Herokuにログインする
+heroku login --interactive
